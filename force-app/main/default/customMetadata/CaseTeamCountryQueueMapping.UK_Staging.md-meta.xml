@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>UK Staging</label>
+    <protected>false</protected>
+    <values>
+        <field>Active__c</field>
+        <value xsi:type="xsd:boolean">false</value>
+    </values>
+    <values>
+        <field>CS_Country__c</field>
+        <value xsi:type="xsd:string">United Kingdom</value>
+    </values>
+    <values>
+        <field>CS_Team__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Conexiom_Email__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Conexiom_User__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>EmailId__c</field>
+        <value xsi:type="xsd:string">cs.uk@solenis.com</value>
+    </values>
+    <values>
+        <field>Enquiry_Queue_Owner__c</field>
+        <value xsi:type="xsd:string">Staging</value>
+    </values>
+    <values>
+        <field>FollowUp_Queue_Owner__c</field>
+        <value xsi:type="xsd:string">Staging</value>
+    </values>
+    <values>
+        <field>Legacy__c</field>
+        <value xsi:type="xsd:string">Solenis</value>
+    </values>
+    <values>
+        <field>Mailbox_Address__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>Order_Queue_Owner__c</field>
+        <value xsi:type="xsd:string">Staging</value>
+    </values>
+    <values>
+        <field>Queue_name__c</field>
+        <value xsi:type="xsd:string">Staging</value>
+    </values>
+    <values>
+        <field>Shared_Inbox_Queue__c</field>
+        <value xsi:nil="true"/>
+    </values>
+    <values>
+        <field>TCS_Queue_Owner__c</field>
+        <value xsi:type="xsd:string">UKNord</value>
+    </values>
+</CustomMetadata>

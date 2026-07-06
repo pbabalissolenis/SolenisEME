@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+  <label>Email to Case Artifacts</label>
+  <hasActivationRequired>false</hasActivationRequired>
+  <fieldPermissions><field>Case.EmailServiceAddress__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>Case.ThreadId__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>Case.Mail_Category__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>Case.SubjectKey__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>Case.SourceEmailFrom__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>Case.LastInboundEmailAt__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>EmailMessage.MessageId__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>EmailMessage.EmailServiceAddress__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>EmailMessage.ThreadId__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+  <fieldPermissions><field>EmailMessage.Category__c</field><readable>true</readable><editable>true</editable></fieldPermissions>
+</PermissionSet>

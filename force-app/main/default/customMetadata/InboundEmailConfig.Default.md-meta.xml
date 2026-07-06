@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Default</label>
+    <protected>false</protected>
+    <values>
+        <field>ClosedRecentDays__c</field>
+        <value xsi:type="xsd:double">3.0</value>
+    </values>
+    <values>
+        <field>DebugEnabled__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>EnableHeaderESAMatching__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>FallbackMatchWindowDays__c</field>
+        <value xsi:type="xsd:double">30.0</value>
+    </values>
+    <values>
+        <field>HeaderAllowlist__c</field>
+        <value xsi:type="xsd:string">Delivered-To
+Envelope-To
+X-Envelope-To
+X-Forwarded-To
+X-Original-To
+X-Rcpt-To</value>
+    </values>
+    <values>
+        <field>IgnoreFromContains__c</field>
+        <value xsi:type="xsd:string">mailer-daemon
+postmaster</value>
+    </values>
+    <values>
+        <field>IgnoreIfBodyContains__c</field>
+        <value xsi:type="xsd:string">ref:_00D
+ref:_500
+:_ref</value>
+    </values>
+    <values>
+        <field>IgnoreIfFromIsActiveUser__c</field>
+        <value xsi:type="xsd:boolean">true</value>
+    </values>
+    <values>
+        <field>IgnoreIfHeaderExists__c</field>
+        <value xsi:type="xsd:string">x-sfdc-entityid
+x-sfdc-original-rcpt
+x-sfdc-senderid
+x-sfdc-emailcategory</value>
+    </values>
+    <values>
+        <field>IgnoreSubjectContains__c</field>
+        <value xsi:type="xsd:string">out of office
+auto-reply
+autoreply
+vacation</value>
+    </values>
+</CustomMetadata>
