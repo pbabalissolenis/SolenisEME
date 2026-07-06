@@ -1,14 +1,18 @@
-# Workspace: SFDX / Azure DevOps development
+# Workspace: SFDX / Azure DevOps (live codebase)
 
-This folder is the **active development workspace** for Salesforce DX work and Azure DevOps delivery.
+This folder holds the **authoritative Salesforce source** for the Email Service solution.
 
-| Role | Path |
-|------|------|
-| **Active SFDX + ADO dev** | `/Users/pbabalis/Documents/WorkspaceSFDXProjects/SolenisEmailService` |
-| **Active GitHub Copilot dev** | `/Users/pbabalis/Documents/WorkspaceGitHubProjects/SolenisEmailService` |
-| **Reference only (do not edit)** | `/Users/pbabalis/Documents/Solenis/Solenis-EmailService/ccm` |
+## Three-tool workflow
 
-## Primary remote
+| Tool | Folder | Purpose |
+|------|--------|---------|
+| **Cursor AI** | `/Users/pbabalis/Documents/WorkspaceCURSORProjects/SolenisEME` | AI planning — **applies code changes here** |
+| **SFDX + ADO (this folder)** | `/Users/pbabalis/Documents/WorkspaceSFDXProjects/SolenisEmailService` | Live metadata, deploy, ADO git |
+| **GitHub Copilot** | `/Users/pbabalis/Documents/WorkspaceGitHubProjects/SolenisEmailService` | VS Code + Solenis Copilot |
+
+| Reference (read-only) | `/Users/pbabalis/Documents/Solenis/Solenis-EmailService/ccm` |
+
+## Primary remote (ADO)
 
 ```bash
 git remote add ado https://dev.azure.com/<ORG>/<PROJECT>/_git/Solenis-EmailService
@@ -20,29 +24,27 @@ git push -u ado main
 ```bash
 cd /Users/pbabalis/Documents/WorkspaceSFDXProjects/SolenisEmailService
 
-# Salesforce CLI
 sf org login web --alias sf980 --set-default
 sf project deploy start --manifest manifest/package.xml --target-org sf980
 
-# Git
 git pull ado main
-# ... make changes ...
+# ... changes (from Cursor or manual) ...
 git add .
 git commit -m "Your message"
 git push ado main
 ```
 
-## Sync from GitHub workspace
-
-After Copilot work in `WorkspaceGitHubProjects`, pull via ADO or GitHub:
+## Sync from GitHub Copilot workspace
 
 ```bash
-git pull github main   # if github remote is added
-# or wait for ADO sync if both remotes are pushed
+git pull github main
+git push ado main
 ```
 
-## Open in VS Code
+## Open in VS Code (SFDX only — not Copilot primary)
 
 ```bash
 code /Users/pbabalis/Documents/WorkspaceSFDXProjects/SolenisEmailService
 ```
+
+For **GitHub Copilot**, open `WorkspaceGitHubProjects/SolenisEmailService` instead.
